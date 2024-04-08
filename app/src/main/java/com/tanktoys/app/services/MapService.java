@@ -44,4 +44,9 @@ public class MapService {
         Map map = new Map();
         return db.Delete(map, id);
     }
+
+    public Map[] getMapsByCreatorAddress(String address) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'getMapsByCreatorAddress'");
+    }
 }
