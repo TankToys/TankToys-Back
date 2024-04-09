@@ -30,6 +30,8 @@ public class AppApplication {
 					.allowedOrigins("${CORS_sources}");
 				registry.addMapping("${mapPath}")
 					.allowedOrigins("${CORS_sources}");
+				registry.addMapping("${multiplayerPath}")
+					.allowedOrigins("${CORS_sources}");
 			}
 		};
 	}

@@ -29,12 +29,8 @@ public class MultiplayerService {
                 guestList,
                 host.toString(),
                 gameMode);
-        if (room.insertRoom(thisRoom)) {
-            System.out.println(thisRoom.id);
-            return thisRoom.id;
-        } else {
-            return "";
-        }
+                
+        return room.insertRoom(thisRoom) ? thisRoom.id : "";
     }
 
     public boolean AddGuestToRoom(String roomId, Address guest){

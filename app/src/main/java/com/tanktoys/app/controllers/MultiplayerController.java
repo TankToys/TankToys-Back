@@ -88,6 +88,9 @@ public class MultiplayerController {
             @ApiResponse(responseCode = "400", content = @Content) })
     @PostMapping(value = "/data/{roomId}",produces = MediaType.APPLICATION_JSON_VALUE)
     public ResponseEntity data(@PathVariable("roomId") String roomId, @RequestBody RoomData room){
+        if (room.GetRoomId() != -1) { // good room
+			System.out.println(room);
+        }
         return new ResponseEntity(new RoomData(), HttpStatus.BAD_REQUEST);
     }
 

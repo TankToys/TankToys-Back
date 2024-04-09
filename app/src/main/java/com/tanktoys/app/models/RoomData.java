@@ -14,7 +14,7 @@ public class RoomData {
     private List<PlayerPositions> PlayerPositions;
 
     public RoomData(){
-            this.roomId = 0;
+            this.roomId = -1;
             this.PlayerPositions = new ArrayList<PlayerPositions>();
             this.PlayerPositions.add(new PlayerPositions());
         }
